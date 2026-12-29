@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
   <img src="./assets/terminal-hero.svg" alt="wookat · AI 产品开发与全栈工程项目" width="100%" />
 </div>
 
@@ -22,13 +22,12 @@
 
 - [速申](https://apply.zalize.com)：求职资料与网申表单辅助，提交仍由用户确认；浏览器插件 + Hono/Workers 后端。
 - [Interview Copilot](https://interview.zalize.com)：桌面/浏览器采集端与移动 Web 协作的面试准备和练习工具；Electron、WebSocket 与 Durable Objects。
-- [RezUp 简历工作台](https://cv.zalize.com)：简历编辑、内容组织与导出。
+- [NoteCV 简历母库](https://notecv.com) · [开源](https://github.com/wookat/cvkit)：简历编辑、内容组织与导出。
 - [AStock](https://astock.zalize.com)：量化研究数据、因子与可视化；与模拟组合中的 [AI 操盘手](https://stock.zalize.com) 研究资产分开，不宣称实盘收益。
 - [真题营](https://zhenti.zalize.com)：考研政治 Web 与微信小程序跨端刷题；小程序代码和生产 Web 后端分仓维护。
 - [投顾助手](https://invest.zalize.com)：FastAPI + Expo/React Native 的移动/Web 投顾信息工程。
 - [RiseWake](https://grow.zalize.com)：独立开发者产品分发、内容工程与获客归因；Workers / Hono / D1 / React。
 - [SeatMark 座签](https://www.seatmark.cn)：考场名单、模板排版与批量打印；公开源码是 *source-available*，不是标准开源许可。
-- [AI CDK 数字商品目录](https://aicdks.com)：商品同步、运营控制台与边缘店面；购买交付由上游完成。
 
 ## 国际化游戏、AI 与数据
 
